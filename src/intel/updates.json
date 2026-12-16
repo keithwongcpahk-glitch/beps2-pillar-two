@@ -1,5 +1,24 @@
 [
   {
+    "id": "jp-2026-12-09-gir-exchange-partners-update",
+    "date": "2026-12-09",
+    "dateNote": "NTA 新着情報 (What's New) lists the partner-list PDF on 9 December 2026 (令和8年12月9日). The PDF itself is marked 'as at 30 November 2026' (令和８年（2026年）11月30日現在), and the GIR exchange hub page labels it 令和８年11月.",
+    "jurisdiction": "JP",
+    "title": "NTA updates list of jurisdictions for automatic exchange of GIR information with Japan: 29 partners",
+    "summary": "On 9 December 2026 the NTA updated '日本との間におけるGIRの自動的情報交換の実施対象国・地域' (as at 30 November 2026). The list now has 29 partner jurisdictions, up from 25 in the 21 October 2026 version (as at 1 October 2026). Compared with the archived October version, the additions are Germany, France, Romania and the Isle of Man; the Isle of Man is marked outbound-only (Japan provides GIR but does not receive), as Slovakia already was. Hong Kong remains on the list and Singapore is still not listed. The first outbound exchange deadline for GIRs relating to fiscal years ending on or before 31 March 2025 remains 31 March 2027.",
+    "topic": "Filing / GIR",
+    "sourceUrl": "https://www.nta.go.jp/taxes/shiraberu/kokusai/eoi/pdf/0026007-035.pdf",
+    "sourceName": "NTA – 日本との間におけるGIRの自動的情報交換の実施対象国・地域 (令和8年11月) PDF",
+    "sourceType": "official",
+    "secondarySourceUrl": "https://www.nta.go.jp/information/news/news.htm",
+    "secondarySourceName": "NTA – 新着情報 (What's New), listing dated 令和8年12月9日",
+    "affectsCalc": "no",
+    "impactNote": "none for current engine. Exchange-partner list / filing mechanics only; no change to JP IIR/QDMTT rates or start dates.",
+    "status": "new",
+    "verified": true,
+    "verificationNote": "Fetched and read on 16 Dec 2026: NTA 新着情報 listing (令和8年12月9日), the GIR exchange hub page (link labelled 令和８年11月) and the current PDF (as at 30 Nov 2026; 29 jurisdictions). Compared against the Internet Archive copy of the same PDF captured 31 Oct 2026 (as at 1 Oct 2026; 25 jurisdictions) to identify the four additions."
+  },
+  {
     "id": "hk-2026-11-27-iro-amendment-of-schedules-notice",
     "date": "2026-11-27",
     "dateNote": "Official gazettal date 27 November 2026 per the Inland Revenue Department's Amendments to Inland Revenue Ordinance page, which lists L.N. 157 of 2026 against 27.11.2026. The Notice was made by the Secretary for Financial Services and the Treasury on 23 November 2026. The Government press release of 25 November 2026 (issued 15:00 HKT) announced that the instruments would be gazetted on 27 November and tabled at the Legislative Council for negative vetting on 2 December 2026. HTTP Last-Modified on the IRD-hosted Gazette PDF is 27 November 2026 08:57:55 GMT.",
