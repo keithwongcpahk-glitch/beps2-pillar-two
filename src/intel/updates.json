@@ -1,5 +1,24 @@
 [
   {
+    "id": "jp-2026-12-18-fy2027-reform-outline-simplified-etr",
+    "date": "2026-12-18",
+    "dateNote": "The ruling parties' outline (令和９年度税制改正大綱, Liberal Democratic Party and Japan Innovation Party) is dated 令和８年１２月１８日, and the LDP announcement page is dated 2026年12月18日. The 18 Dec 2026 refresh ran at about 08:54 HKT, before the outline was published, so it is catalogued on this run. As of 21 Dec 2026 the MOF 税制改正の概要 pages still list only the FY2027 tax reform requests; the Cabinet decision on the government outline had not been posted.",
+    "jurisdiction": "JP",
+    "title": "Ruling parties decide FY2027 tax reform outline: permanent simplified ETR safe harbour for global minimum tax proposed",
+    "summary": "On 18 December 2026 the Liberal Democratic Party and Japan Innovation Party decided the FY2027 tax reform outline (令和９年度税制改正大綱). For the tax on the international minimum top-up amount for each fiscal year (Japan's IIR/UTPR), it proposes that the current jurisdictional top-up and the permanent-difference adjustment top-up be reduced to zero where the jurisdiction's simplified jurisdictional ETR (簡易国別実効税率) is at least 15%, or where the simplified income less simplified losses for that jurisdiction is zero or negative; special tests apply to certain investment entities and stateless constituent entities. The relief would be available only for a fiscal year where no jurisdictional top-up arose in any fiscal year beginning within the two years before that year starts, or where all constituent entities located in the jurisdiction applied the relief in the immediately preceding fiscal year. Note 2 applies the same revision to the domestic minimum top-up tax (QDMTT). Note 3 applies the change to fiscal years beginning on or after 31 December 2026. The outline also proposes excluding from covered taxes certain IIR/UTPR taxes charged by another jurisdiction, and limiting the QDMTT-related exemption where the QDMTT period differs from the accounting period to cases where the consistency conditions are met in every overlapping QDMTT period. Local inhabitant tax would follow the national changes. This is a ruling-party outline, not enacted law.",
+    "topic": "Safe harbours",
+    "sourceUrl": "https://storage.jimin.jp/pdf/news/policy/214884_1.pdf",
+    "sourceName": "Liberal Democratic Party – 令和９年度税制改正大綱 (18 Dec 2026), PDF, 141 pages",
+    "sourceType": "official",
+    "secondarySourceUrl": "https://oecdpillars.com/japan-2027-tax-outline-pillar-two-simplified-etr-safe-harbour/",
+    "secondarySourceName": "oecdpillars.com – Japan's 2027 tax outline proposes a permanent Pillar Two simplified ETR safe harbour, 18 Dec 2026 (secondary)",
+    "affectsCalc": "no",
+    "impactNote": "Proposal only — not yet approved by Cabinet or enacted. Do not auto-edit rules. If enacted, a permanent simplified ETR safe harbour (15% simplified ETR test or non-positive net simplified income, with the two-year lookback / prior-year-use condition) from fiscal years beginning on or after 31 Dec 2026 would need modelling for JP IIR/UTPR and the domestic minimum tax; it is not in the current engine. Watch for the Cabinet outline (usually late December) and the 2027 amendment bill.",
+    "status": "new",
+    "verified": true,
+    "verificationNote": "Official LDP outline PDF (linked from https://www.jimin.jp/news/policy/214884.html, page dated 2026年12月18日) downloaded and read on 21 Dec 2026. Cover dated 令和８年１２月１８日, 自由民主党・日本維新の会; PDF creation 18 Dec 2026. Section 五 国際課税 ２ グローバル・ミニマム課税への対応 (pp. 117–119) read: simplified ETR test of 15%, non-positive net simplified income test, note 1 eligibility conditions, note 2 parallel domestic minimum tax revision, note 3 application to fiscal years beginning on or after 令和８年12月31日, items (2) and (3), and local tax conformity. MOF outline pages checked 21 Dec 2026: FY2027 outline not yet posted there."
+  },
+  {
     "id": "jp-2026-12-09-gir-exchange-partners-update",
     "date": "2026-12-09",
     "dateNote": "NTA 新着情報 (What's New) lists the partner-list PDF on 9 December 2026 (令和8年12月9日). The PDF itself is marked 'as at 30 November 2026' (令和８年（2026年）11月30日現在), and the GIR exchange hub page labels it 令和８年11月.",
