@@ -1,5 +1,24 @@
 [
   {
+    "id": "jp-2026-12-25-cabinet-fy2027-reform-outline",
+    "date": "2026-12-25",
+    "dateNote": "The Cabinet outline (令和９年度税制改正の大綱) is dated 令和８年12月25日 and marked 閣議決定. MOF posted it on the FY2027 税制改正の概要 page; the page and PDF were last modified on 25 Dec 2026 at about 08:20 HKT. The 24 Dec 2026 refresh had found the Cabinet outline not yet posted.",
+    "jurisdiction": "JP",
+    "title": "Cabinet approves FY2027 tax reform outline: permanent simplified ETR safe harbour for global minimum tax",
+    "summary": "On 25 December 2026 the Cabinet approved the FY2027 tax reform outline (令和９年度税制改正の大綱). For the tax on the international minimum top-up amount for each fiscal year (Japan's IIR/UTPR), it provides that the current jurisdictional top-up and the permanent-difference adjustment top-up are reduced to zero where the jurisdiction's simplified jurisdictional ETR (簡易国別実効税率) is at least 15%, or where simplified income less simplified losses for that jurisdiction is zero or negative; special tests apply to certain investment entities and stateless constituent entities. The relief is available only for a fiscal year where no jurisdictional top-up arose in any fiscal year beginning within the two years before that year starts, or where all constituent entities located in the jurisdiction applied the relief in the immediately preceding fiscal year. Note 2 applies the same revision to the domestic minimum top-up tax. Note 3 applies the change to fiscal years beginning on or after 31 December 2026. The outline also excludes from covered taxes certain IIR/UTPR taxes charged by another jurisdiction, and limits the QDMTT-related exemption where the QDMTT period differs from the accounting period to cases where the consistency conditions are met in every overlapping QDMTT period. Local inhabitant tax follows the national changes. The global-minimum-tax section is the same as the 18 December 2026 ruling-party outline already catalogued. This is a Cabinet decision on the outline, not enacted law.",
+    "topic": "Safe harbours",
+    "sourceUrl": "https://www.mof.go.jp/tax_policy/tax_reform/outline/fy2027/20261225taikou.pdf",
+    "sourceName": "Ministry of Finance Japan – 令和９年度税制改正の大綱 (Cabinet decision, 25 Dec 2026), PDF, 113 pages",
+    "sourceType": "official",
+    "secondarySourceUrl": "https://www.mof.go.jp/tax_policy/tax_reform/outline/fy2027/09taikou_gaiyou.pdf",
+    "secondarySourceName": "Ministry of Finance Japan – 令和９年度税制改正の大綱の概要 (summary PDF)",
+    "affectsCalc": "no",
+    "impactNote": "Cabinet-approved outline, not yet enacted. Do not auto-edit rules. If enacted, a permanent simplified ETR safe harbour (15% simplified ETR test or non-positive net simplified income, with the two-year lookback / prior-year-use condition) from fiscal years beginning on or after 31 Dec 2026 would need modelling for JP IIR/UTPR and the domestic minimum tax; it is not in the current engine. Watch for the 2027 amendment bill.",
+    "status": "new",
+    "verified": true,
+    "verificationNote": "MOF FY2027 outline page https://www.mof.go.jp/tax_policy/tax_reform/outline/fy2027/index.html opened on 25 Dec 2026 and newly lists 税制改正の大綱 and 税制改正の大綱の概要, which were absent on 24 Dec 2026. The outline PDF cover reads 令和９年度税制改正の大綱, 令和８年12月25日, 閣議決定. Section 五 国際課税 ２ グローバル・ミニマム課税への対応 (pp. 92–93) was read and, after whitespace and page-number normalisation, matches the corresponding section of the 18 Dec 2026 LDP/Japan Innovation Party outline. The summary PDF states that, in line with the January 2026 OECD/G20 Inclusive Framework agreement and discussions on simplifying the global minimum tax ETR calculation, a permanent simplification measure will be introduced."
+  },
+  {
     "id": "jp-2026-12-18-fy2027-reform-outline-simplified-etr",
     "date": "2026-12-18",
     "dateNote": "The ruling parties' outline (令和９年度税制改正大綱, Liberal Democratic Party and Japan Innovation Party) is dated 令和８年１２月１８日, and the LDP announcement page is dated 2026年12月18日. The 18 Dec 2026 refresh ran at about 08:54 HKT, before the outline was published, so it is catalogued on this run. As of 21 Dec 2026 the MOF 税制改正の概要 pages still list only the FY2027 tax reform requests; the Cabinet decision on the government outline had not been posted.",
