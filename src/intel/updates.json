@@ -1,5 +1,24 @@
 [
   {
+    "id": "jp-2026-12-28-gir-exchange-partners-update",
+    "date": "2026-12-28",
+    "dateNote": "NTA 新着情報 (What's New) lists the partner-list PDF on 28 December 2026 (令和8年12月28日). The PDF itself is marked 'as at 11 December 2026' (令和８（2026）年12月11日現在). The GIR exchange hub page labels the PDF 令和８年12月.",
+    "jurisdiction": "JP",
+    "title": "NTA updates list of jurisdictions for automatic exchange of GIR information with Japan: 33 partners",
+    "summary": "On 28 December 2026 the NTA listed an updated '日本との間におけるGIRの自動的情報交換の実施対象国・地域' (as at 11 December 2026). The list now has 33 partner jurisdictions, up from 29 in the 9 December 2026 version (as at 30 November 2026). The additions are Cyprus, Bulgaria, Poland and Portugal. Slovakia and the Isle of Man remain marked outbound-only (Japan provides GIR but does not receive). Hong Kong remains on the list and Singapore is still not listed. The first outbound exchange deadline for GIRs relating to fiscal years ending on or before 31 March 2025 remains 31 March 2027.",
+    "topic": "Filing / GIR",
+    "sourceUrl": "https://www.nta.go.jp/taxes/shiraberu/kokusai/eoi/pdf/0026007-035.pdf",
+    "sourceName": "NTA – 日本との間におけるGIRの自動的情報交換の実施対象国・地域 (令和8年12月) PDF",
+    "sourceType": "official",
+    "secondarySourceUrl": "https://www.nta.go.jp/information/news/news.htm",
+    "secondarySourceName": "NTA – 新着情報 (What's New), listing dated 令和8年12月28日",
+    "affectsCalc": "no",
+    "impactNote": "none for current engine. Exchange-partner list / filing mechanics only; no change to JP IIR/QDMTT rates or start dates.",
+    "status": "new",
+    "verified": true,
+    "verificationNote": "Fetched and read on 29 Dec 2026: NTA 新着情報 listing dated 令和8年12月28日 linking the partner-list PDF, the GIR exchange hub page https://www.nta.go.jp/taxes/shiraberu/kokusai/eoi/takokuseki.htm (link labelled 令和８年12月), and the current PDF (as at 11 Dec 2026; 33 jurisdictions). Compared with the 28 Dec 2026 saved copy of the same PDF (as at 30 Nov 2026; 29 jurisdictions) to identify the four additions: Cyprus, Bulgaria, Poland and Portugal."
+  },
+  {
     "id": "jp-2026-12-25-cabinet-fy2027-reform-outline",
     "date": "2026-12-25",
     "dateNote": "The Cabinet outline (令和９年度税制改正の大綱) is dated 令和８年12月25日 and marked 閣議決定. MOF posted it on the FY2027 税制改正の概要 page; the page and PDF were last modified on 25 Dec 2026 at about 08:20 HKT. The 24 Dec 2026 refresh had found the Cabinet outline not yet posted.",
