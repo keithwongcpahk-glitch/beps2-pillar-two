@@ -1,5 +1,24 @@
 [
   {
+    "id": "hk-2026-12-30-gir-data-preparation-tool",
+    "date": "2026-12-30",
+    "dateNote": "IRD GMT/HKMTT page states that the Department launched the Data Preparation Tool for GloBE Information Return under the Pillar Two Portal on 30 December 2026. The user guide PDF is marked (12/2026) and its HTTP Last-Modified is 30 Dec 2026 01:30:06 GMT (09:30 HKT), after the 30 Dec 2026 morning refresh, which still described the page as byte-identical to the 29 Dec copy.",
+    "jurisdiction": "HK",
+    "title": "IRD launches the GIR Data Preparation Tool on the Pillar Two Portal",
+    "summary": "On 30 December 2026 the Inland Revenue Department launched the Data Preparation Tool for GloBE Information Return under the Pillar Two Portal. A Part 4AA entity of an in-scope MNE group for a fiscal year beginning on or after 1 January 2025 may prepare the GIR data file in XML using either self-developed software or this tool, by selecting “Use Data Preparation Tool” under the “Return” tab. The December 2026 user guide covers a new GIR data file where the top-up tax return has not yet been filed, and amendments or deletions where the return has already been filed. The XML file must still be validated, signed and encrypted with the Department’s Encryption Tool before upload. The launch does not change the GIR filing obligation or the statutory filing deadlines.",
+    "topic": "Filing / GIR",
+    "sourceUrl": "https://www.ird.gov.hk/eng/tax/bus_beps.htm",
+    "sourceName": "IRD – Global minimum tax and Hong Kong minimum top-up tax for multinational enterprise groups (launch banner dated 30 December 2026)",
+    "sourceType": "official",
+    "secondarySourceUrl": "https://www.ird.gov.hk/eng/pdf/p2portal/userguides/data_preparation_tool.pdf",
+    "secondarySourceName": "IRD – A Guide to using GIR Data Preparation Tool (12/2026), listed on the Pillar Two Portal Resource Centre",
+    "affectsCalc": "no",
+    "impactNote": "none for current engine. Filing-tool launch only; HKMTT/IIR rates, start dates, safe harbours and filing deadlines unchanged.",
+    "status": "new",
+    "verified": true,
+    "verificationNote": "Opened the IRD GMT/HKMTT page on 31 Dec 2026 HKT. The banner reads: launched the Data Preparation Tool for GloBE Information Return under the Pillar Two Portal on 30 December 2026, for a Part 4AA entity of an in-scope MNE group for a fiscal year beginning on or after 1 January 2025. The GIR XML Schema section says the file may be prepared with self-developed software or the tool, and must be encrypted with the Encryption Tool before upload. Opened the user guide PDF (12/2026) and the Pillar Two Portal Resource Centre, which lists “A guide to using GIR Data Preparation Tool” marked New. The 30 Dec 2026 saved copy of the GMT/HKMTT page still said only that a Part 4AA entity can prepare a test data file for validation testing."
+  },
+  {
     "id": "sg-2026-12-29-mmt-amendment-regulations",
     "date": "2026-12-29",
     "dateNote": "SSO status line: 'Published in Subsidiary Legislation Supplement on 29 Dec 2026'. Made on 24 December 2026. Comes into operation on 30 December 2026. The 29 Dec 2026 refresh still listed only S 861/2025, S 1060/2024 and S 1062/2024 as subsidiary legislation of the MEMTA 2024.",
